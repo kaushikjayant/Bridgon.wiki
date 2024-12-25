@@ -8,7 +8,7 @@ Artificial Intelligence (AI) offers transformative potential in streamlining and
 
 * From Code to Documentation: AI algorithms can analyze source code (Verilog, VHDL, SystemVerilog) and automatically generate high-level documentation, including block diagrams, data flow graphs, and interface specifications.
 * Natural Language Processing (NLP): AI-powered NLP tools can extract key information from design specifications, meeting minutes, and other textual sources to generate comprehensive documentation in various formats (PDF, HTML, Markdown).
-* Enhanced Documentation Accuracy and Consistency:
+## Enhanced Documentation Accuracy and Consistency:
 
 * Automated Checks: AI can perform automated checks for consistency, completeness, and accuracy within the documentation. This includes verifying cross-references, identifying missing information, and detecting potential errors.
 * Style and Grammar Checks: AI-powered tools can assist in improving the overall quality of documentation by checking for grammar, spelling, and style consistency.
